@@ -1,6 +1,8 @@
 # Building
 ## Build tools
-All components are built with Java 8 and [Apache Maven](http://maven.apache.org/), version `3.3.9` or newer.
+All components are built with Java 8 and [Apache Maven](http://maven.apache.org/), version `3.3.9` or newer. 
+
+Make sure that your Maven is configured to use Java 8 by configuring the `JAVA_HOME` env to point to the correct Java JDK.
 ## Compiling and Packaging
 To build all components, run the following command from the root directory of the project:
 ```
@@ -48,6 +50,6 @@ After the push operation completes then the CF Multiapps Controller should be up
 ## Usage via CF MTA plugin
 In order to use the CF MTA deploy service you should install the [CF MTA plugin](https://github.com/cloudfoundry-incubator/multiapps-cli-plugin), so follow the instructions in the [Download and installation](https://github.com/cloudfoundry-incubator/multiapps-cli-plugin#download-and-installation) section there. For the set of supported operations and examples refer to the [Usage](https://github.com/cloudfoundry-incubator/multiapps-cli-plugin#usage) section.
 
-If using a different [host](https://github.com/cloudfoundry-incubator/multiapps-controller/blob/master/com.sap.cloud.lm.sl.cf.web/manifests/manifest.yml#L4) than the default for your CF Multiapps Controller either set the following ENV `DEPLOY_SERVICE_URL=<deploy-service-app-url>` or run CF MTA plugin commands with `-u <deploy-service-app-url>` so that they are executed against your instance(s) of the Multiapps Controller.
+If using a different [host](https://github.com/cloudfoundry-incubator/multiapps-controller/blob/master/com.sap.cloud.lm.sl.cf.web/manifests/manifest.yml#L4) than the default for your CF Multiapps Controller either set the following env `DEPLOY_SERVICE_URL=<deploy-service-app-url>` or run CF MTA plugin commands with `-u <deploy-service-app-url>` so that they are executed against your instance(s) of the Multiapps Controller.
 
 You could use a modified [spring-music](https://github.com/nvvalchev/spring-music) application, which is extended and adapted to the MTA model to test your newly deployed Multiapps Controller.
