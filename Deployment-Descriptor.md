@@ -1,5 +1,3 @@
-# Deployment Descriptor
-
 The MultiApps deployment descriptor is a YAML file that defines the relations between the different applications (modules), services (resources) and contains information needed for their deployment and configuration to the Cloud Foundry platform.
 
 ## MTA Information
