@@ -1,5 +1,3 @@
-# MultiApps Archives
-
 The MultiApps Controller provides a way to deploy a complex composition of applications and services that are bundled together in a MultiApps Archive (also known as MTA Archive or MTAR) based on the [Multi-Target Application (MTA)](https://www.sap.com/documents/2016/06/e2f618e4-757c-0010-82c7-eda71af511fa.html) model. These archives are created in a way compatible with the [JAR file specification](https://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html), which allows the use of common tools for creating, modifying and signing such types of archives.
 
 ## Archive File Structure
