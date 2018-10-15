@@ -16,7 +16,7 @@ Modules represent the applications that are deployed and managed by the MultiApp
 
 * **type** - The module-type of the module. Module-types are defined in the [manifest.yml](/cloudfoundry-incubator/multiapps-controller/blob/master/com.sap.cloud.lm.sl.cf.web/manifests/manifest.yml#L26) and provide predefined parameters and properties that are merged with the ones explicitly stated in the module.
 
-* **parameters** - The parameters are used to detail deployment semantics to the MultiApps Controller such as memory, instances, host name and others. For more details check the [[Parameters|Supported Parameters]]. 
+* **parameters** - The parameters are used to detail deployment semantics to the MultiApps Controller such as memory, instances, host name and others. For more details check the [[Parameters|Supported Parameters#module-parameters]]. 
 
 * **properties** - Module properties represent the user-defined ENV values that the application should have once deployed.
 
@@ -42,7 +42,7 @@ Resources are external from the MTAR itself and can represent the services, serv
 
   * **configuration** - Provides a way to have cross-MTA dependency to modules from another MTA that have their provided dependency with a field `public: true`.
 
-* **parameters** - The parameters are used to detail deployment semantics to the MultiApps Controller such as service name, service plan and service instance name. For more details check the [[Parameters|Supported Parameters]].
+* **parameters** - The parameters are used to detail deployment semantics to the MultiApps Controller such as service name, service plan and service instance name. For more details check the [[Parameters|Supported Parameters#resource-parameters]].
 
 * **properties** - The properties of resources are mainly used to pass values to the modules that depend on them via references.
 
