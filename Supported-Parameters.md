@@ -16,10 +16,12 @@ host / hosts | The hostname(s) or subdomain(s) where an application is available
 instances | The number of application instances that will be started during the deployment | The default for the CF instance | 5
 memory | The memory limit for each instance of an application. This parameter requires a unit of measurement M, MB, G or GB | The default for the CF instance | 1G
 no-start | If set to *true* the application will not be started during deployment. | false | true / false
+route-path | The context path which will be part of the application default URI | n/a | /myapp
 service-broker-name | The name of the service broker in the Cloud Foundry environment to be created and registered for the specified application module | The application's name | example-app
 service-broker-url | Specifies the value of the service broker universal resource locator (URL) to register | n/a | ${default-url}
 service-broker-user | The name of the user required for authentication by the controller at the service broker when performing service-related requests | n/a | ${generated-user}
 service-broker-password | The password used for authentication by the controller at the service broker when performing service-related requests | n/a | ${generated-password}
+service-broker-space-scoped | If set to *true* the service broker will be scoped to only the target space | false | true / false
 upload-timeout | The application upload timeout in seconds	 | 3600 | 1800
 
 ## Resource Parameters
