@@ -1,5 +1,17 @@
 The MultiApps deployment descriptor is a YAML file that defines the relations between the different applications (modules), services (resources) and contains information needed for their deployment and configuration to the Cloud Foundry platform.
 
+## Editor Schema Support
+
+Writing YAML descriptors in plain text is often hard so we have contributed a schema to the public [Schema Store](http://schemastore.org/json/). This would provide you an almost out of the box support when writing MultiApps deployment descriptors in some of the more popular IDEs. The schema would provide you with auto-completion as well as suggestions and syntax checking.
+
+### IntelliJ
+
+The latest version of [IntelliJ](https://www.jetbrains.com/idea/) provides an out of the box support for Schema Store. This means that you won't have to do anything. Keep in mind that if you want support for [[extension descriptors|Extension Descriptor]] you would need to set the `*mtaext` in the IDE as YAML when first asked. If you set it to Plain Text you won't receive the IDE won't provide you the schema's functionality.
+
+### Visual Studio Code
+
+For [VSCode](https://code.visualstudio.com/) the functionality requires a bit more work to have. You would need to install the following extension from the marketplace: [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) which will provide you schema support. Make sure that inside the extension's configuration settings the option for downloading schemas from the schema store is enabled. Sadly it only works with files ending in `.yml` or `.yaml` so it won't work for [[extension descriptors|Extension Descriptor]].
+
 ## MTA Information
 
 * **ID** - The ID of the MultiApps application. The MTA ID has to be unique in the space it is being deployed to, otherwise it would override the already deployed MultiApps application.
