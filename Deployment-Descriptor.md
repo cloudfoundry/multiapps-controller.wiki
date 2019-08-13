@@ -4,7 +4,7 @@ The MultiApps deployment descriptor is a YAML file that defines the relations be
 
 * **ID** - The ID of the MultiApps application. The MTA ID has to be unique in the space it is being deployed to, otherwise it would override the already deployed MultiApps application.
 
-* **_schema-version** - The MTA schema version that the MultiApps Controller should use to process the archive. Currently the highest supported version is `'3.1'`.
+* **_schema-version** - The MTA schema version that the MultiApps Controller should use to process the archive. Currently the highest supported version is `'3.3'`.
 
 * **version** - The version of your MultiApps application. For instance `1.0.0`.
 
@@ -15,6 +15,8 @@ Modules represent the applications that are deployed and managed by the MultiApp
 * **name** - The name or id of the module that is unique within the MTA. This name would also match the application name if not otherwise overriden by the `app-name` parameter.
 
 * **type** - The module-type of the module. Module-types are defined in the [manifest.yml](/cloudfoundry-incubator/multiapps-controller/blob/master/com.sap.cloud.lm.sl.cf.web/manifests/manifest.yml#L26) and provide predefined parameters and properties that are merged with the ones explicitly stated in the module.
+
+* **hooks** - [[Hooks|Module Hooks]] allow execution of descriptor defined commands at specific moments of the module's lifecycle.
 
 * **parameters** - The parameters are used to detail deployment semantics to the MultiApps Controller such as memory, instances, host name and others. For more details check the [[Parameters|Supported Parameters#module-parameters]]. 
 
