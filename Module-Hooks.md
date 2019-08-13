@@ -7,7 +7,10 @@ You can use hooks to change the typical deployment process, in this case to enab
 * **type** - The type of the hook. Currently the only supported type is `task`.
 
 * **phase** - The phase of the module's lifecycle at which the hook will be executed. Currently the following phases are supported: 
-`application.before-stop.live | application.before-stop.idle | application.after-stop.live | application.after-stop.idle`
+	* `application.before-stop.live`
+	* `application.before-stop.idle`
+	* `application.after-stop.live`
+	* `application.after-stop.idle`
 
 * **parameters** - The supported hook parameters which are used to define the hook's functionality.
 
