@@ -4,9 +4,19 @@ The MultiApps deployment descriptor is a YAML file that defines the relations be
 
 Writing YAML descriptors in plain text is often hard so we have contributed a schema to the public [Schema Store](http://schemastore.org/json/). This would provide you an almost out of the box support when writing MultiApps deployment descriptors in some of the more popular IDEs. The schema would provide you with auto-completion as well as suggestions and syntax checking.
 
+### What it offers?
+
+* **Auto-completion** for all MTA spec entities as well as the [[Supported Parameters]] by the MultiApps Controller.
+
+* **Structure checks** for mandatory elements as well overall structure of the descriptors.
+
+* **Tooltips** with description of each entity or parameter on all levels of the descriptor.
+
+* **Default values** as well as value validation for certain elements of the descriptor.
+
 ### IntelliJ
 
-The latest version of [IntelliJ](https://www.jetbrains.com/idea/) provides an out of the box support for Schema Store. This means that you won't have to do anything. Keep in mind that if you want support for [[extension descriptors|Extension Descriptor]] you would need to set the `*mtaext` in the IDE as YAML when first asked. If you set it to Plain Text you won't receive the IDE won't provide you the schema's functionality.
+The latest version of [IntelliJ](https://www.jetbrains.com/idea/) provides an out of the box support for Schema Store. This means that you won't have to do anything. Keep in mind that if you want support for [[extension descriptors|Extension Descriptor]] you would need to set the `*.mtaext` in the IDE as YAML when first asked. If you set it to Plain Text you won't receive the IDE won't provide you the schema's functionality.
 
 ### Visual Studio Code
 
